@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SP Cars LLC | High Performance</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Bebas+Neue&family=Inter:wght@400;500;600&family=Montserrat:wght@700;900&display=swap"
+        rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'sp-obsidian': '#050505',
+                        'sp-accent': '#fc6304', /* New Vibrant Orange */
+                        'sp-titanium': '#F2F2F2',
+                        'sp-gray-cool': '#A1A1A1',
+                        'sp-gray-dark': '#111111',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Bebas Neue', 'sans-serif'],
+                        heavy: ['Montserrat', 'sans-serif'],
+                        tech: ['Archivo Black', 'sans-serif'],
+                    },
+                    backgroundImage: {
+                        'tech-grid': "linear-gradient(to right, #1a1a1a 1px, transparent 1px), linear-gradient(to bottom, #1a1a1a 1px, transparent 1px)",
+                        'metallic': "linear-gradient(135deg, #333 0%, #000 50%, #333 100%)",
+                        'vignette': "radial-gradient(circle, transparent 0%, #050505 100%)",
+                    },
+                    boxShadow: {
+                        'neon-orange': '0 0 10px rgba(252, 99, 4, 0.3), 0 0 20px rgba(252, 99, 4, 0.1)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <style>
+        body {
+            background-color: #050505;
+            color: #F2F2F2;
+            overflow-x: hidden;
+        }
+
+        /* Hide scrollbar for clean look */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #050505;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #333;
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #fc6304;
+        }
+
+        .clip-path-chamfer {
+            clip-path: polygon(10% 0, 100% 0, 100% 90%, 90% 100%, 0 100%, 0 10%);
+        }
+
+        .text-stroke-accent {
+            -webkit-text-stroke: 1px #fc6304;
+            color: transparent;
+        }
+
+        .text-stroke-white {
+            -webkit-text-stroke: 1px rgba(255, 255, 255, 0.2);
+            color: transparent;
+        }
+
+        .bg-grid-pattern {
+            background-size: 40px 40px;
+        }
+
+        @keyframes glow-pulse {
+            0% {
+                filter: drop-shadow(0 0 2px rgb(255, 252, 250));
+            }
+
+            50% {
+                filter: drop-shadow(0 0 10px rgb(255, 255, 255));
+            }
+
+            100% {
+                filter: drop-shadow(0 0 2px rgb(255, 144, 75));
+            }
+        }
+
+        .animate-glow {
+            animation: glow-pulse 4s infinite;
+        }
+    </style>
+
+</head>
+
+<body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+
+</html>
