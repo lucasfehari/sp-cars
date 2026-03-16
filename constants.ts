@@ -8,8 +8,8 @@ export const CONTACT_EMAIL = "manager@spcarssales.com";
 export const CONTACT_ADDRESS = "12822 W Colonial Dr, Winter Garden, FL 34787";
 
 export const STORE_HOURS = [
-  { day: "Mon - Fri", hours: "9:00 AM - 6:00 PM" },
-  { day: "Sat", hours: "9:00 AM - 5:00 PM" },
+  { day: "Mon - Fri", hours: "9:00 AM - 6:30 PM" },
+  { day: "Sat", hours: "9:00 AM - 4:00 PM" },
   { day: "Sun", hours: "Closed" }
 ];
 
