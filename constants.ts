@@ -125,7 +125,7 @@ export const CARS: Car[] = [
 
 export const NAV_LINKS = [
   { label: 'HOME', href: '/' },
-  { label: 'ABOUT', href: '#about' },
+  /*{ label: 'ABOUT', href: '#about' },*/
   { label: 'CLIENTS', href: '#clients' },
   { label: 'CONTACT', href: '#contact' },
 ];

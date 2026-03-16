@@ -81,14 +81,6 @@ const Hero: React.FC = () => {
         </div>
       </div>
 
-      {/* Technical Sidebar Decor */}
-      <div className="absolute left-8 top-1/2 -translate-y-1/2 hidden md:flex flex-col gap-8 items-center opacity-30">
-        <div className="w-[1px] h-32 bg-white"></div>
-        <span className="writing-vertical-rl text-xs font-tech tracking-widest text-white rotate-180">
-          <DecryptedText text={t('hero.scroll')} speed={30} revealDelay={2000} />
-        </span>
-      </div>
-
     </section>
   );
 };
